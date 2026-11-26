@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-bspa-navy: #0a1e33;
+  --color-bspa-navy-soft: #1d2746;
+  --color-bspa-dark: #141515;
+  --color-bspa-gold: #ffb703;
+  --color-bspa-gold-hover: #cf9400;
+  --color-bspa-gold-soft: #ffeab6;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
